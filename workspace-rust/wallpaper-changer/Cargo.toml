@@ -15,10 +15,10 @@ image = "0.25.10"
 rand = "0.10.1"
 yaml-rust2 = "0.13.0"
 walkdir = "2.5.0"
-windows = { version = "0.62.2", features = [
+windows = { version = "0.101.0", features = [
   "Win32_Security",
   "Win32_Storage_FileSystem",
   "Win32_System_Console",
   "Win32_UI_WindowsAndMessaging"
 ]}
-windows-registry = "0.100.0"
+windows-registry = "0.101.0"
